@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Junuri Sreeja — CS Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">JS</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Sreeja<span class="logo-bracket">/&gt;</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <i class="fas fa-code"></i> Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up">
+        <span class="name-line">Junuri</span>
+        <span class="name-line accent-text">Sreeja</span>
+      </h1>
+      <div class="hero-title reveal-up">
+        <span class="title-prefix">I am a </span>
+        <span id="typed-text" class="typed-highlight"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-tagline reveal-up">
+        Passionate About AI, Web Development & Scalable Software Solutions
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-socials reveal-up">
+        <a href="https://github.com/junurisreeja" target="_blank" class="social-pill">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://leetcode.com/u/junurisreeja/" target="_blank" class="social-pill">
+          <i class="fas fa-code"></i> LeetCode
+        </a>
+        <a href="https://www.linkedin.com/in/sreeja-junuri-b76794295" target="_blank" class="social-pill">
+          <i class="fab fa-linkedin-in"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="mouse-icon"><div class="mouse-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Who I Am</span>
+        <h2>About <span class="accent-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card-wrap reveal-left">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-initials">JS</div>
+              <div class="avatar-glow"></div>
+            </div>
+            <div class="floating-badge badge-1"><i class="fab fa-python"></i> Python</div>
+            <div class="floating-badge badge-2"><i class="fab fa-java"></i> Java</div>
+            <div class="floating-badge badge-3"><i class="fas fa-brain"></i> AI/ML</div>
+            <div class="floating-badge badge-4"><i class="fas fa-database"></i> SQL</div>
+          </div>
+        </div>
+        <div class="about-info reveal-right">
+          <p class="about-bio">
+            Computer Science student skilled in <span class="highlight">Java</span>, <span class="highlight">Python</span>, <span class="highlight">SQL</span>, and web development with hands-on experience in <span class="highlight">AI-powered</span> and responsive web applications. Strong problem-solving, teamwork, and analytical skills with a keen interest in software development and IT roles.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-icon"><i class="fas fa-project-diagram"></i></span>
+              <div>
+                <strong>3+</strong>
+                <p>Projects Built</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon"><i class="fas fa-certificate"></i></span>
+              <div>
+                <strong>5+</strong>
+                <p>Certifications</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon"><i class="fas fa-graduation-cap"></i></span>
+              <div>
+                <strong>8.5</strong>
+                <p>CGPA</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-chip"><i class="fas fa-check-circle"></i> AI & ML Enthusiast</div>
+            <div class="highlight-chip"><i class="fas fa-check-circle"></i> Full-Stack Developer</div>
+            <div class="highlight-chip"><i class="fas fa-check-circle"></i> Problem Solver</div>
+            <div class="highlight-chip"><i class="fas fa-check-circle"></i> Team Player</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I Know</span>
+        <h2>My <span class="accent-text">Skills</span></h2>
+      </div>
+      <div class="skills-tabs reveal-up">
+        <button class="tab-btn active" data-tab="programming">Programming</button>
+        <button class="tab-btn" data-tab="webdev">Web Dev</button>
+        <button class="tab-btn" data-tab="database">Database</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+      </div>
+      <div class="skills-panels">
+
+        <div class="skills-panel active" id="tab-programming">
+          <div class="skills-grid">
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-java"></i></div>
+              <div class="skill-info">
+                <span>Java</span>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-python"></i></div>
+              <div class="skill-info">
+                <span>Python</span>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-copyright"></i></div>
+              <div class="skill-info">
+                <span>C</span>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
+              <div class="skill-info">
+                <span>DSA (Java)</span>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-panel" id="tab-webdev">
+          <div class="skills-grid">
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-html5"></i></div>
+              <div class="skill-info"><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+              <div class="skill-info"><span>CSS3</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+              <div class="skill-info"><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+              <div class="skill-info"><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-panel" id="tab-database">
+          <div class="skills-grid">
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-database"></i></div>
+              <div class="skill-info"><span>MySQL</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-leaf"></i></div>
+              <div class="skill-info"><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-server"></i></div>
+              <div class="skill-info"><span>NoSQL</span><div class="skill-bar"><div class="skill-fill" data-width="68"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-panel" id="tab-tools">
+          <div class="skills-grid">
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+              <div class="skill-info"><span>Git</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fab fa-github"></i></div>
+              <div class="skill-info"><span>GitHub</span><div class="skill-bar"><div class="skill-fill" data-width="87"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+              <div class="skill-info"><span>AWS</span><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-robot"></i></div>
+              <div class="skill-info"><span>Gemini AI</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+              <div class="skill-info"><span>Data Analysis</span><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
+            </div>
+            <div class="skill-card reveal-up">
+              <div class="skill-icon"><i class="fas fa-bug"></i></div>
+              <div class="skill-info"><span>Debugging</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I've Built</span>
+        <h2>Featured <span class="accent-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up" data-project="0">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-utensils"></i></div>
+            <div class="project-number">01</div>
+          </div>
+          <h3>Gunbun Restaurant Webpage</h3>
+          <p>Mobile-friendly responsive restaurant website featuring interactive menu and gallery built with modern CSS techniques.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>Flexbox</span><span>Grid</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn-sm btn-glow" onclick="openModal(0)"><i class="fas fa-eye"></i> Details</button>
+            <a href="https://junurisreeja.github.io/GunBun/" target="_blank" class="btn-sm btn-outline-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up featured-project" data-project="1">
+          <div class="project-glow"></div>
+          <div class="project-badge">AI Powered</div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+            <div class="project-number">02</div>
+          </div>
+          <h3>Resume Streamlining using GEN-AI</h3>
+          <p>AI-powered resume analyzer with Gemini Pro Vision, ATS keyword analysis, and resume-job compatibility evaluation.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Flask</span><span>Gemini AI</span><span>ATS</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn-sm btn-glow" onclick="openModal(1)"><i class="fas fa-eye"></i> Details</button>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-project="2">
+          <div class="project-glow"></div>
+          <div class="project-badge">Full-Stack</div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-brain"></i></div>
+            <div class="project-number">03</div>
+          </div>
+          <h3>ResumeIQ — AI Resume Assistant</h3>
+          <p>Full-stack AI resume analysis platform with ATS matching, skill-gap analysis, scoring system, PDF export and authentication.</p>
+          <div class="project-tags">
+            <span>Flask</span><span>AI</span><span>PDF</span><span>Auth</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn-sm btn-glow" onclick="openModal(2)"><i class="fas fa-eye"></i> Details</button>
+            <a href="https://junurisreeja.github.io/ResumeIQ/" target="_blank" class="btn-sm btn-outline-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODALS -->
+  <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Milestones</span>
+        <h2>My <span class="accent-text">Achievements</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal-up">
+          <div class="achievement-icon"><i class="fas fa-rocket"></i></div>
+          <div class="achievement-counter" data-target="3">0</div>
+          <div class="achievement-label">AI & Web Projects</div>
+          <p>Built production-level AI and web applications</p>
+        </div>
+        <div class="achievement-card reveal-up">
+          <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+          <div class="achievement-counter" data-target="5">0</div>
+          <div class="achievement-label">Certifications</div>
+          <p>Industry-recognized technical certifications</p>
+        </div>
+        <div class="achievement-card reveal-up">
+          <div class="achievement-icon"><i class="fas fa-code"></i></div>
+          <div class="achievement-counter" data-target="100">0</div>
+          <div class="achievement-label">Problems Solved</div>
+          <p>DSA and competitive programming challenges</p>
+        </div>
+        <div class="achievement-card reveal-up">
+          <div class="achievement-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div class="achievement-counter" data-target="3">0</div>
+          <div class="achievement-label">Responsive Apps</div>
+          <p>Mobile-friendly web applications delivered</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Academic Journey</span>
+        <h2>My <span class="accent-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2023 – 2027</div>
+            <h3>B.Tech — Computer Science & Engineering</h3>
+            <p class="timeline-sub">Currently pursuing undergraduate degree</p>
+            <div class="timeline-gpa"><span>CGPA</span> <strong>8.5</strong></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"><i class="fas fa-school"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-year">Intermediate</div>
+            <h3>MPC — Mathematics, Physics, Chemistry</h3>
+            <p class="timeline-sub">Higher Secondary Education</p>
+            <div class="timeline-gpa"><span>GPA</span> <strong>9.7</strong></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"><i class="fas fa-book-open"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-year">Secondary</div>
+            <h3>SSC — Secondary School Certificate</h3>
+            <p class="timeline-sub">Secondary Education</p>
+            <div class="timeline-gpa"><span>GPA</span> <strong>10.0</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Credentials</span>
+        <h2>My <span class="accent-text">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal-up">
+          <div class="cert-icon"><i class="fab fa-aws"></i></div>
+          <div class="cert-info">
+            <h4>AWS Academy Certifications</h4>
+            <p>Amazon Web Services — Cloud Fundamentals</p>
+            <div class="cert-badge">Cloud</div>
+          </div>
+        </div>
+        <div class="cert-card reveal-up">
+          <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+          <div class="cert-info">
+            <h4>Cisco Networking Certifications</h4>
+            <p>Cisco — Networking & Infrastructure</p>
+            <div class="cert-badge">Networking</div>
+          </div>
+        </div>
+        <div class="cert-card reveal-up">
+          <div class="cert-icon"><i class="fas fa-globe"></i></div>
+          <div class="cert-info">
+            <h4>Saylor Academy Networks</h4>
+            <p>Saylor Academy — Computer Networks</p>
+            <div class="cert-badge">Networks</div>
+          </div>
+        </div>
+        <div class="cert-card reveal-up">
+          <div class="cert-icon"><i class="fas fa-project-diagram"></i></div>
+          <div class="cert-info">
+            <h4>AlgoUniversity Graphs Workshop</h4>
+            <p>AlgoUniversity — Graph Algorithms & DSA</p>
+            <div class="cert-badge">DSA</div>
+          </div>
+        </div>
+        <div class="cert-card reveal-up">
+          <div class="cert-icon"><i class="fas fa-robot"></i></div>
+          <div class="cert-info">
+            <h4>AI-ML Virtual Internship</h4>
+            <p>Artificial Intelligence & Machine Learning</p>
+            <div class="cert-badge">AI/ML</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODING PROFILES -->
+  <section id="profiles" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Find Me Online</span>
+        <h2>Coding <span class="accent-text">Profiles</span></h2>
+      </div>
+      <div class="profiles-grid">
+        <a href="https://github.com/junurisreeja" target="_blank" class="profile-card-link reveal-up">
+          <div class="profile-coding-card">
+            <div class="pc-icon"><i class="fab fa-github"></i></div>
+            <div class="pc-info">
+              <h4>GitHub</h4>
+              <p>@junurisreeja</p>
+              <span>View Repositories →</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://leetcode.com/u/junurisreeja/" target="_blank" class="profile-card-link reveal-up">
+          <div class="profile-coding-card leet">
+            <div class="pc-icon"><i class="fas fa-code"></i></div>
+            <div class="pc-info">
+              <h4>LeetCode</h4>
+              <p>@junurisreeja</p>
+              <span>View Solutions →</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/sreeja-junuri-b76794295" target="_blank" class="profile-card-link reveal-up">
+          <div class="profile-coding-card linkedin">
+            <div class="pc-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="pc-info">
+              <h4>LinkedIn</h4>
+              <p>Sreeja Junuri</p>
+              <span>Connect Now →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Let's Talk</span>
+        <h2>Get In <span class="accent-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's Build Something Amazing</h3>
+          <p>I'm always open to new opportunities, collaborations, and interesting projects. Feel free to reach out!</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:junurisreeja@gmail.com">junurisreeja@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+918686864344">+91 8686864344</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Location</strong>
+                <span>India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/junurisreeja" target="_blank" class="c-social"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/sreeja-junuri-b76794295" target="_blank" class="c-social"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:junurisreeja@gmail.com" class="c-social"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" placeholder=" " required/>
+              <label for="name">Your Name</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder=" " required/>
+              <label for="email">Your Email</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" placeholder=" " required/>
+              <label for="subject">Subject</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <textarea id="message" placeholder=" " rows="5" required></textarea>
+              <label for="message">Your Message</label>
+              <div class="form-line"></div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Sreeja<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p>Designed & Developed with <span class="heart">♥</span> by Junuri Sreeja</p>
+        <p class="footer-copy">© 2024 All Rights Reserved</p>
+      </div>
+    </div>
+    <a href="#hero" class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
